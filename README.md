@@ -8,3 +8,17 @@
 ## Repository Purpose
 
 This repository will document my planning, design, construction, programming, testing, evaluation, and final capstone deliverables.
+
+Exploring Three Potential Problems:
+
+
+Existing Approaches
+
+
+Research Log
+
+
+Problem Recommendation: Shared Small-Parts Workflow
+
+
+Source Notes
