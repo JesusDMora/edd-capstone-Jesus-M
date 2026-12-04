@@ -9,16 +9,12 @@
 
 This repository will document my planning, design, construction, programming, testing, evaluation, and final capstone deliverables.
 
-Exploring Three Potential Problems:
+[Exploring Three Potential Problems](https://github.com/JesusDMora/edd-capstone-Jesus-M/blob/main/research/problem-exploration.md)
 
+[Existing Approaches](https://github.com/JesusDMora/edd-capstone-Jesus-M/blob/main/research/existing-approaches.md)
 
-Existing Approaches
+[Research Log](https://github.com/JesusDMora/edd-capstone-Jesus-M/blob/main/research/research-log.md)
 
+[Problem Recommendation: Shared Small-Parts Workflow](https://github.com/JesusDMora/edd-capstone-Jesus-M/blob/main/research/problem-recommendation.md)
 
-Research Log
-
-
-Problem Recommendation: Shared Small-Parts Workflow
-
-
-Source Notes
+[Source Notes](https://github.com/JesusDMora/edd-capstone-Jesus-M/blob/main/research/sources.md)
